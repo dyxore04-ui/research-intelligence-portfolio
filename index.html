@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phuntsho Dema — Research &amp; Creative Portfolio</title>
+<meta name="description" content="The public portfolio of Phuntsho Dema: creative writing, Bhutanese oral history, archaeology, research intelligence and the Norvaya venture.">
+<meta name="theme-color" content="#1F3A5F">
+<meta property="og:title" content="Phuntsho Dema — Research &amp; Creative Portfolio">
+<meta property="og:description" content="Creative work, research, institutional architecture, humanity, environment and space.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%231F3A5F'/><text x='32' y='43' font-family='Georgia,serif' font-size='30' fill='white' text-anchor='middle'>PD</text></svg>">
+<style>
+  :root{
+    --navy:#1F3A5F; --navy-2:#2E5587; --navy-deep:#152A46;
+    --light:#E8EEF5; --lighter:#F5F8FB; --border:#B7C4D4;
+    --grey:#555F6B; --text:#222; --white:#fff;
+    --serif:Georgia,"Times New Roman",serif;
+    --sans:Aptos,Calibri,"Segoe UI",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+    --maxw:1080px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:80px}
+  body{margin:0;font-family:var(--sans);color:var(--text);background:#fff;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+  a{color:var(--navy-2)}
+  .skip{position:absolute;left:-999px;top:0;background:var(--navy);color:#fff;padding:.5rem 1rem;z-index:100}
+  .skip:focus{left:0}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+
+  /* Header / nav */
+  header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:saturate(150%) blur(8px);border-bottom:1px solid var(--light)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy);font-weight:700;letter-spacing:.02em}
+  .brand .mark{width:34px;height:34px;border-radius:8px;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:var(--serif);font-size:15px}
+  nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+  nav a{color:var(--navy);text-decoration:none;font-size:.95rem;font-weight:600;padding:6px 0;border-bottom:2px solid transparent}
+  nav a:hover,nav a:focus-visible{border-bottom-color:var(--navy)}
+  .menu-btn{display:none;background:none;border:1px solid var(--border);border-radius:8px;padding:6px 10px;color:var(--navy);font-size:1.2rem;cursor:pointer}
+
+  /* Hero (cover style) */
+  .hero{background:linear-gradient(180deg,#fff 0%,var(--lighter) 100%);padding:96px 0 88px;text-align:center;border-bottom:1px solid var(--light)}
+  .eyebrow{color:var(--grey);letter-spacing:.22em;text-transform:uppercase;font-size:.78rem;font-weight:700;margin:0 0 18px}
+  .hero h1{font-size:clamp(2rem,5vw,3.4rem);color:var(--navy);letter-spacing:.04em;text-transform:uppercase;margin:0;line-height:1.15}
+  .rule{width:220px;height:2px;background:var(--navy);margin:30px auto}
+  .hero .name{font-size:clamp(1.3rem,2.6vw,1.8rem);font-weight:700;margin:0}
+  .hero .meta{color:var(--grey);margin:8px 0 0}
+  .hero .themes{color:var(--navy);font-style:italic;margin:34px auto 0;max-width:760px}
+  .hero .themes span{white-space:nowrap}
+  .btn{display:inline-block;margin-top:36px;background:var(--navy);color:#fff;text-decoration:none;padding:12px 26px;border-radius:999px;font-weight:600;box-shadow:0 6px 18px rgba(31,58,95,.18)}
+  .btn:hover{background:var(--navy-deep)}
+
+  /* Sections */
+  section{padding:76px 0}
+  section.alt{background:var(--lighter)}
+  h2.sec{font-size:clamp(1.5rem,3vw,2rem);color:var(--navy);margin:0 0 10px;padding-bottom:12px;border-bottom:2px solid var(--navy);letter-spacing:.01em}
+  h2.sec .num{color:var(--navy-2);margin-right:.35em}
+  .lead{font-size:1.08rem;max-width:820px}
+  h3{color:var(--navy);font-size:1.25rem;margin:0 0 6px}
+  h4{color:var(--navy-2);font-size:1.02rem;margin:22px 0 8px}
+  p{margin:.6em 0}
+
+  /* About + classification */
+  .two{display:grid;grid-template-columns:1.25fr 1fr;gap:36px;align-items:start;margin-top:24px}
+  .panel{background:#fff;border:1px solid var(--border);border-radius:14px;padding:24px 26px}
+  .panel h3{margin-bottom:12px}
+  .class-list{list-style:none;padding:0;margin:0}
+  .class-list li{padding:10px 0;border-top:1px solid var(--light)}
+  .class-list li:first-child{border-top:0}
+  .class-note{font-size:.93rem;color:var(--grey);margin-top:12px;font-style:italic}
+
+  /* Focus grid */
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+  .focus{background:#fff;border:1px solid var(--light);border-top:4px solid var(--navy);border-radius:12px;padding:20px 20px 18px;box-shadow:0 2px 10px rgba(31,58,95,.05)}
+  .focus .ico{font-size:1.5rem;line-height:1;display:block;margin-bottom:10px}
+  .focus h3{font-size:1.05rem}
+  .focus p{color:var(--grey);font-size:.95rem;margin:0}
+
+  /* Project cards */
+  .project{background:#fff;border:1px solid var(--border);border-radius:16px;padding:30px 32px;margin-top:28px;box-shadow:0 4px 18px rgba(31,58,95,.06)}
+  .meta-box{background:var(--light);border-radius:8px;padding:10px 16px;margin:14px 0 18px;font-size:.95rem}
+  .meta-box div{display:flex;gap:8px;flex-wrap:wrap}
+  .meta-box b{color:var(--navy)}
+  .badge{display:inline-block;background:var(--navy);color:#fff;font-size:.74rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:999px;vertical-align:middle;margin-left:8px}
+  .badge.proposed{background:#fff;color:var(--navy);border:1px solid var(--navy)}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:8px 36px}
+  ul.clean{padding-left:1.2em;margin:.4em 0}
+  ul.clean li{margin:.25em 0}
+  .missions{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:10px}
+  .mission{background:var(--lighter);border-left:3px solid var(--navy-2);border-radius:8px;padding:14px 16px}
+  .mission .m{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--navy-2);font-weight:700}
+  .mission h4{margin:4px 0 6px;color:var(--navy)}
+  .mission p{font-size:.94rem;margin:0}
+  .principle{border-left:4px solid var(--navy);background:var(--light);padding:12px 18px;border-radius:0 8px 8px 0;color:var(--navy);font-style:italic;margin-top:20px}
+
+  /* Progress */
+  .progress{margin:18px 0 6px}
+  .progress .labels{display:flex;justify-content:space-between;font-size:.92rem;color:var(--navy);font-weight:700}
+  .bar{height:12px;background:var(--light);border-radius:999px;overflow:hidden;margin-top:6px}
+  .bar span{display:block;height:100%;width:40%;background:var(--navy);border-radius:999px}
+
+  /* Venture */
+  .two-col{grid-template-columns:repeat(2,1fr)}
+  .venture{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:26px}
+  .card{background:#fff;border:1px solid var(--border);border-radius:14px;padding:24px 26px}
+  .card h3{display:flex;align-items:center;gap:10px}
+  .pillars{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center;margin:14px 0 6px}
+  .pillar{background:var(--light);color:var(--navy);border-radius:10px;padding:14px;text-align:center;font-weight:700}
+  .pillar small{display:block;font-weight:400;color:var(--grey);margin-top:4px}
+  .link-node{color:var(--navy);font-size:1.3rem}
+
+  /* Timeline */
+  .timeline{list-style:none;padding:0;margin:26px 0 0;position:relative}
+  .timeline:before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--border)}
+  .timeline li{position:relative;padding:0 0 22px 36px}
+  .timeline li:before{content:"";position:absolute;left:2px;top:7px;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--navy)}
+  .timeline .when{font-weight:700;color:var(--navy)}
+
+  /* Status table */
+  .table-wrap{overflow-x:auto;margin-top:24px;border:1px solid var(--border);border-radius:12px}
+  table{width:100%;border-collapse:collapse;background:#fff}
+  th{background:var(--navy);color:#fff;text-align:left;padding:12px 18px;font-size:.95rem}
+  td{padding:11px 18px;border-top:1px solid var(--light)}
+  tr:nth-child(even) td{background:var(--lighter)}
+  .st{display:inline-block;padding:2px 10px;border-radius:999px;font-size:.85rem;font-weight:600;background:var(--light);color:var(--navy)}
+
+  /* Principles */
+  .principles{display:grid;grid-template-columns:1fr 1fr;gap:16px 22px;margin-top:26px;counter-reset:p}
+  .pr{display:flex;gap:16px;background:#fff;border:1px solid var(--light);border-radius:12px;padding:18px 20px}
+  .pr .n{flex:0 0 38px;height:38px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:700}
+  .pr h3{font-size:1.05rem;margin:0 0 4px}
+  .pr p{margin:0;color:var(--grey);font-size:.96rem}
+
+  /* Closing + contact */
+  .closing{background:var(--navy);color:#fff}
+  .closing h2.sec{color:#fff;border-bottom-color:rgba(255,255,255,.5)}
+  .closing p{max-width:820px;font-size:1.06rem}
+  .closing .quote{font-family:var(--serif);font-size:1.35rem;line-height:1.5;font-style:italic;border-left:3px solid rgba(255,255,255,.6);padding-left:20px;margin:22px 0}
+  footer{background:var(--navy-deep);color:#cfd8e3;padding:26px 0;font-size:.9rem;text-align:center}
+
+  @media (max-width:880px){
+    .grid,.missions{grid-template-columns:1fr 1fr}
+    .two,.venture,.principles,.two-col{grid-template-columns:1fr}
+  }
+  @media (max-width:640px){
+    body{font-size:16px}
+    section{padding:56px 0}
+    .hero{padding:64px 0 60px}
+    .grid,.missions,.cols{grid-template-columns:1fr}
+    .project{padding:22px 20px}
+    .menu-btn{display:block}
+    nav{position:absolute;top:64px;left:0;right:0;background:#fff;border-bottom:1px solid var(--light);display:none}
+    nav.open{display:block}
+    nav ul{flex-direction:column;gap:0;padding:8px 24px 16px}
+    nav li a{display:block;padding:10px 0}
+    .pillars{grid-template-columns:1fr;text-align:center}
+    .link-node{transform:rotate(90deg)}
+  }
+  .contact-card{display:flex;gap:22px;align-items:center;background:#fff;border:1px solid var(--border);border-radius:14px;padding:26px 28px;margin-top:24px;max-width:720px}
+  .mark.big{flex:0 0 64px;width:64px;height:64px;border-radius:14px;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:var(--serif);font-size:26px}
+  .contact-card h3{margin:0}
+  .contact-card p{margin:.2em 0}
+
+  @media print{header.site,.btn,.menu-btn{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#about">Skip to content</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="#top"><span class="mark">PD</span> Phuntsho Dema</a>
+    <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false" aria-controls="menu">☰</button>
+    <nav id="menu" aria-label="Primary">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#focus">Focus Areas</a></li>
+        <li><a href="#projects">Projects &amp; Research</a></li>
+        <li><a href="#venture">Venture</a></li>
+        <li><a href="#principles">Principles</a></li>
+        <li><a href="#status">Status</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Portfolio</p>
+      <h1>The Complete Work Portfolio</h1>
+      <div class="rule"></div>
+      <p class="name">Phuntsho Dema</p>
+      <p class="meta">Master Portfolio | 9 December 2026</p>
+      <p class="themes">
+        <span>Creative Work</span> • <span>Research</span> • <span>Institutional Architecture</span> • <span>Artificial Intelligence</span> •
+        <span>Technology</span> • <span>Humanity</span> • <span>Environment</span> • <span>Space</span>
+      </p>
+      <a class="btn" href="#projects">Explore the work</a>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <h2 class="sec"><span class="num">1.</span>Introduction</h2>
+      <div class="two">
+        <div>
+          <p class="lead">This portfolio documents the creative, intellectual, research, institutional and technological projects developed by Phuntsho Dema.</p>
+          <p>The work spans many disciplines, from Bhutanese literature and oral history to archaeology, research methodology, venture development, and programmes for humanity, the environment and space.</p>
+        </div>
+        <aside class="panel" aria-labelledby="cls">
+          <h3 id="cls">Portfolio classification</h3>
+          <p style="margin-top:0">Each project is identified as one of the following:</p>
+          <ul class="class-list">
+            <li><b>Completed artefact:</b> A document, draft, dossier or archive exists.</li>
+            <li><b>Ongoing:</b> Work has begun but is not finished.</li>
+            <li><b>Designed:</b> A system or institutional architecture has been specified.</li>
+            <li><b>Proposed:</b> An identified future programme requiring further development.</li>
+          </ul>
+          <p class="class-note">This distinction ensures that ambitions are not misrepresented as completed achievements.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOCUS -->
+  <section id="focus" class="alt">
+    <div class="wrap">
+      <h2 class="sec"><span class="num">2.</span>Focus Areas</h2>
+      <div class="grid">
+        <div class="focus"><span class="ico" aria-hidden="true">✒️</span><h3>Creative Writing &amp; Literature</h3><p>Fiction and Bhutanese campus literature.</p></div>
+        <div class="focus"><span class="ico" aria-hidden="true">🏔️</span><h3>Bhutanese Oral History &amp; Cultural Research</h3><p>Documenting oral traditions and their transmission.</p></div>
+        <div class="focus"><span class="ico" aria-hidden="true">🏛️</span><h3>Archaeology &amp; Ancient History</h3><p>Early human civilisation and monumental architecture.</p></div>
+        <div class="focus"><span class="ico" aria-hidden="true">🔎</span><h3>Research Methodology</h3><p>Source evaluation, evidence verification and analytical reasoning.</p></div>
+        <div class="focus"><span class="ico" aria-hidden="true">🤝</span><h3>Venture Capital &amp; Institutional Governance</h3><p>Responsible investment, transparency and accountability.</p></div>
+        <div class="focus"><span class="ico" aria-hidden="true">🤖</span><h3>Artificial Intelligence</h3><p>Responsible, human-supervised applications of AI.</p></div>
+        <div class="focus"><span class="ico" aria-hidden="true">🌱</span><h3>Healthcare, Education &amp; Human Development</h3><p>Inclusion, accessibility and wellbeing.</p></div>
+        <div class="focus"><span class="ico" aria-hidden="true">📰</span><h3>Media Literacy &amp; Information Integrity</h3><p>Information verification and critical thinking.</p></div>
+        <div class="focus"><span class="ico" aria-hidden="true">🌍</span><h3>Climate, Environment &amp; Animal Welfare</h3><p>Climate strategy, ecological restoration and biodiversity.</p></div>
+        <div class="focus"><span class="ico" aria-hidden="true">🔭</span><h3>Astronomy, Space &amp; Mars Research</h3><p>A dedicated future programme for scientific exploration.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="wrap">
+      <h2 class="sec"><span class="num">3.</span>Projects &amp; Research</h2>
+
+      <!-- Novel -->
+      <article class="project">
+        <h3>A Love Remembered — Sherubtse College Novel</h3>
+        <div class="meta-box">
+          <div><b>Category:</b> Creative writing / Fiction / Bhutanese campus literature</div>
+          <div><b>Status:</b> Ongoing</div>
+        </div>
+        <p><em>A Love Remembered</em> is a romantic coming-of-age novel set around Sherubtse College in Bhutan.</p>
+        <p>The story begins on 4 April 2012 and explores first love, friendship, memory, nostalgia, emotional vulnerability and heartbreak.</p>
+        <div class="cols">
+          <div>
+            <h4>Established story elements</h4>
+            <ul class="clean">
+              <li>Dolkar</li><li>Tenzin</li><li>Pema</li><li>A friend of Tenzin</li><li>Sherubtse College</li><li>Kissing Point</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Established chapters</h4>
+            <ul class="clean">
+              <li>April 4, 2012 — The Call of a Lifetime</li>
+              <li>The First Time I Saw Him</li>
+              <li>The Walk to Kissing Point</li>
+            </ul>
+          </div>
+        </div>
+        <h4>Creative direction</h4>
+        <p>The novel is intended to preserve emotional authenticity, Bhutanese cultural context, character continuity and the atmosphere of university life.</p>
+      </article>
+
+      <!-- Oral history -->
+      <article class="project">
+        <h3>Missing-Time and Hidden-Place Oral History Project</h3>
+        <div class="meta-box">
+          <div><b>Category:</b> Cultural research / Oral history / Investigative research</div>
+          <div><b>Status:</b> Ongoing</div>
+        </div>
+        <p>This research investigates Bhutanese oral traditions concerning individuals who reportedly entered caves, hidden places or unusual locations and returned after experiencing a different passage of time. Some accounts describe people returning after what was remembered as days or years.</p>
+        <p>The research originated from stories remembered from family conversations and accounts reportedly heard from elders in different parts of Bhutan.</p>
+        <div class="cols">
+          <div>
+            <h4>Research objectives</h4>
+            <ul class="clean">
+              <li>Identify and document accounts from different regions.</li>
+              <li>Preserve regional differences and variations.</li>
+              <li>Distinguish firsthand witnesses from secondhand and family retellings.</li>
+              <li>Establish the origins and transmission history of each account.</li>
+              <li>Examine recurring patterns without forcing uniform conclusions.</li>
+              <li>Compare accounts through chronology, geography and cultural context.</li>
+              <li>Evaluate ordinary explanations alongside unusual interpretations.</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Research methodology</h4>
+            <ul class="clean">
+              <li>Source provenance</li>
+              <li>Independent corroboration</li>
+              <li>Reliability assessment</li>
+              <li>Interview documentation</li>
+              <li>Evidence registers</li>
+              <li>Competing hypotheses</li>
+              <li>Transparent uncertainty</li>
+            </ul>
+          </div>
+        </div>
+        <p class="principle">The purpose is to build a responsible cultural and historical record without prematurely declaring extraordinary explanations to be established facts.</p>
+      </article>
+
+      <!-- Archaeology -->
+      <article class="project">
+        <h3>The Unwritten History of Human Civilisation</h3>
+        <div class="meta-box">
+          <div><b>Category:</b> Archaeology / Anthropology / Ancient history</div>
+          <div><b>Status:</b> Ongoing</div>
+        </div>
+        <p>This research programme explores early human civilisation, monumental architecture, prehistoric knowledge, symbolism, astronomy and the development of complex societies.</p>
+        <p>Its initial focus includes Göbekli Tepe and the wider Taş Tepeler archaeological landscape in southeastern Türkiye.</p>
+
+        <h4>Research missions</h4>
+        <div class="missions">
+          <div class="mission"><span class="m">Mission 01</span><h4>The Builders Before the Civilisation</h4><p>Investigates the people responsible for monumental construction, their organisational abilities, engineering knowledge and social structures.</p></div>
+          <div class="mission"><span class="m">Mission 02</span><h4>The Hidden Language of Göbekli Tepe</h4><p>Examines animal symbolism, anthropomorphic representations, repeated visual motifs and possible symbolic interpretations.</p></div>
+          <div class="mission"><span class="m">Mission 03</span><h4>The Wider Neolithic Network</h4><p>Compares Göbekli Tepe, Karahan Tepe, Sayburç and Nevalı Çori, investigating architectural similarities, differences, chronology and possible cultural relationships.</p></div>
+        </div>
+
+        <h4>Existing research artefacts</h4>
+        <ul class="clean">
+          <li>Paper 03 — Wider Neolithic Network</li>
+          <li>Göbekli Tepe Master Research Dossier — Missions 01–03, consolidating three missions, a comparative timeline, an evidence and hypothesis register, references and a proposed fourth mission.</li>
+        </ul>
+
+        <h4>Proposed Mission 04 <span class="badge proposed">Proposed</span></h4>
+        <p><em>The Architecture of Knowledge — Testing Shared Design Principles Across the Taş Tepeler Sites.</em> Proposed research areas include architectural comparisons, geometric patterns, construction methods, chronological relationships, regional variation and evidence-based testing of shared design principles.</p>
+
+        <p class="principle"><b>Research principle:</b> Archaeological observations, scholarly interpretations and speculative hypotheses must remain clearly separated.</p>
+      </article>
+
+      <!-- Research intelligence -->
+      <article class="project">
+        <h3>Grand Research Intelligence Challenge</h3>
+        <div class="meta-box">
+          <div><b>Category:</b> Investigative reasoning / Research intelligence / Analytical development</div>
+          <div><b>Status:</b> In progress</div>
+        </div>
+        <p>A structured programme consisting of 100 missions across 10 disciplines, worth 100 total points.</p>
+        <div class="progress" role="img" aria-label="Missions 1 to 40 of 100 recorded complete">
+          <div class="labels"><span>Missions 1–40 recorded complete</span><span>100 missions</span></div>
+          <div class="bar"><span></span></div>
+        </div>
+        <h4>Core competencies</h4>
+        <div class="cols">
+          <ul class="clean">
+            <li>Source evaluation</li><li>Evidence verification</li><li>Provenance analysis</li><li>Independent corroboration</li><li>Pattern recognition</li>
+          </ul>
+          <ul class="clean">
+            <li>Critical thinking</li><li>Information manipulation detection</li><li>Hypothesis development</li><li>Analytical documentation</li><li>Research integrity</li>
+          </ul>
+        </div>
+        <p class="principle">An established principle from the early challenge responses is that provenance, reliability and source independence should be established before conclusions are drawn.</p>
+        <p>The objective is to complete all 100 missions and produce a final assessment of analytical strengths, reasoning capabilities and areas for improvement.</p>
+
+        <h4>Research Intelligence Hub <span class="badge proposed">Designed concept</span></h4>
+        <p>A proposed integrated environment for managing research projects, evidence, source records, analytical methods, investigations and knowledge development. Full deployment not verified.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- VENTURE -->
+  <section id="venture" class="alt">
+    <div class="wrap">
+      <h2 class="sec"><span class="num">4.</span>Venture — Norvaya</h2>
+      <article class="project" style="margin-top:24px">
+        <h3>Norvaya Pvt Venture Capital</h3>
+        <div class="meta-box">
+          <div><b>Category:</b> Venture capital / Institutional development / Governance</div>
+          <div><b>Status:</b> Architecture and specifications developed; implementation ongoing</div>
+        </div>
+        <p>Norvaya is a long-term institutional and commercial venture concept intended to combine enterprise development, responsible investment, technological innovation and public benefit. Its institutional architecture includes separate but cooperating commercial and nonprofit/public-benefit pillars.</p>
+
+        <div class="pillars" aria-label="Two cooperating pillars">
+          <div class="pillar">Commercial pillar<small>Enterprise &amp; responsible investment</small></div>
+          <div class="link-node" aria-hidden="true">⇄</div>
+          <div class="pillar">Public-benefit pillar<small>Nonprofit foundation with independent trustees</small></div>
+        </div>
+
+        <div class="venture">
+          <div>
+            <h4>Founding economic architecture</h4>
+            <ul class="clean">
+              <li>Commercial and nonprofit/public-benefit organisations remain separate legal entities.</li>
+              <li>Both pillars cooperate through formal institutional arrangements.</li>
+              <li>Public-benefit contributions vary according to financial performance and sustainability.</li>
+              <li>The public-benefit foundation maintains independent trustees.</li>
+              <li>A shared strategic council coordinates broader institutional direction.</li>
+              <li>Commercial success should support sustainable public benefit without undermining institutional stability.</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Governance and accountability</h4>
+            <ul class="clean">
+              <li>Independent auditing</li>
+              <li>Financial transparency</li>
+              <li>Anti-corruption safeguards</li>
+              <li>Risk management</li>
+              <li>Regulatory accountability</li>
+              <li>Conflict-of-interest management</li>
+              <li>Clear separation of authority</li>
+              <li>Independent oversight</li>
+            </ul>
+          </div>
+        </div>
+        <p class="principle"><b>Foundational principle:</b> Greater power must carry greater accountability and liability, particularly where public funds, public authority or public trust are involved.</p>
+      </article>
+
+      <div class="grid two-col">
+        <div class="card">
+          <h3>Environment, Climate &amp; Humanity</h3>
+          <p>An important part of the Norvaya vision. The institution is not intended to focus exclusively on financial or commercial outcomes. Its broader responsibilities include:</p>
+          <ul class="clean">
+            <li>Environmental protection, climate action and ecological restoration</li>
+            <li>Animal welfare and biodiversity</li>
+            <li>Human development, accessibility and education</li>
+            <li>Social wellbeing and responsible technology</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Space, Mars &amp; Astronomy <span class="badge proposed">Proposed</span></h3>
+          <p>A dedicated future programme for scientific exploration and space-related research, intended to preserve a proper institutional place for astronomy, Mars research and broader space ambitions.</p>
+          <p><b>Status:</b> Programme direction established; detailed research and technical development remain outstanding.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRINCIPLES -->
+  <section id="principles">
+    <div class="wrap">
+      <h2 class="sec"><span class="num">5.</span>Shared Principles</h2>
+      <p class="lead">Across these projects, several recurring principles emerge.</p>
+      <div class="principles">
+        <div class="pr"><div class="n">1</div><div><h3>Evidence before certainty</h3><p>Claims should be evaluated through reliable sources, independent verification and transparent reasoning.</p></div></div>
+        <div class="pr"><div class="n">2</div><div><h3>Accountability proportional to power</h3><p>Greater authority, financial discretion and access must bring stronger oversight.</p></div></div>
+        <div class="pr"><div class="n">3</div><div><h3>Independent oversight</h3><p>No regulator, institution or powerful individual should be beyond meaningful review.</p></div></div>
+        <div class="pr"><div class="n">4</div><div><h3>Privacy and responsibility</h3><p>Sensitive information must remain protected and accessible only through appropriate authorisation.</p></div></div>
+        <div class="pr"><div class="n">5</div><div><h3>Human dignity</h3><p>Human development must include people with different abilities, circumstances and strengths.</p></div></div>
+        <div class="pr"><div class="n">6</div><div><h3>Environmental stewardship</h3><p>Nature, biodiversity, animals and climate must be part of long-term institutional responsibility.</p></div></div>
+        <div class="pr"><div class="n">7</div><div><h3>Sustainable public benefit</h3><p>Commercial success should contribute to society without undermining institutional sustainability.</p></div></div>
+        <div class="pr"><div class="n">8</div><div><h3>Responsible innovation</h3><p>Technology and artificial intelligence should be developed with safeguards, accountability and human oversight.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATUS -->
+  <section id="status" class="alt">
+    <div class="wrap">
+      <h2 class="sec"><span class="num">6.</span>Project Status Register</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Project</th><th scope="col">Current status</th></tr></thead>
+          <tbody>
+            <tr><td>A Love Remembered</td><td><span class="st">Ongoing</span></td></tr>
+            <tr><td>Bhutan oral-history research</td><td><span class="st">Ongoing</span></td></tr>
+            <tr><td>Unwritten History of Human Civilisation</td><td><span class="st">Ongoing</span></td></tr>
+            <tr><td>Göbekli Tepe Missions 01–03</td><td><span class="st">Research artefacts consolidated</span></td></tr>
+            <tr><td>Taş Tepeler Mission 04</td><td><span class="st">Proposed</span></td></tr>
+            <tr><td>Grand Research Intelligence Challenge</td><td><span class="st">Missions 1–40 recorded complete</span></td></tr>
+            <tr><td>Research Intelligence Hub</td><td><span class="st">Designed</span></td></tr>
+            <tr><td>Norvaya institutional architecture</td><td><span class="st">Drafted</span></td></tr>
+            <tr><td>Mars and astronomy</td><td><span class="st">Proposed</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 style="margin-top:44px">Chronological project record</h3>
+      <ol class="timeline">
+        <li><div class="when">Earlier project history</div>Sherubtse College novel, <em>A Love Remembered</em></li>
+        <li><div class="when">Long-running research</div>Bhutan missing-time and cave oral-history investigation</li>
+        <li><div class="when">Research training</div>Grand Research Intelligence Challenge</li>
+        <li><div class="when">8 December 2026</div>Göbekli Tepe research papers and Missions 01–03 dossier</li>
+        <li><div class="when">8–9 December 2026</div>Climate, nature, animal welfare, inclusion, Mars and astronomy priorities</li>
+      </ol>
+      <p class="class-note">This chronology reflects identifiable records, not a complete reconstruction of every historical conversation.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="alt">
+    <div class="wrap">
+      <h2 class="sec"><span class="num">7.</span>Contact</h2>
+      <div class="contact-card">
+        <div class="mark big" aria-hidden="true">PD</div>
+        <div>
+          <h3>Phuntsho Dema</h3>
+          <p>Creative work, research and the Norvaya venture.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLOSING -->
+  <section class="closing" id="closing">
+    <div class="wrap">
+      <h2 class="sec"><span class="num" style="color:#cfd8e3">8.</span>Closing Statement</h2>
+      <p>This portfolio represents a broad and evolving body of work connecting creativity, research, institutional development, technology, humanity and environmental responsibility.</p>
+      <p class="quote">Its central ambition is not simply to create projects, but to build systems of knowledge, accountability and responsible development.</p>
+      <p>The work combines curiosity with evidence, innovation with oversight, commercial ambition with public benefit, and technological progress with respect for humanity and the natural world.</p>
+      <p>This portfolio is a foundation of continuing work. It will be updated as projects mature, documents are completed, research is independently verified and proposed programmes become operational.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Phuntsho Dema &nbsp;|&nbsp; Master Portfolio &nbsp;|&nbsp; 9 December 2026</div>
+</footer>
+
+<script>
+  (function(){
+    var b=document.querySelector('.menu-btn'), n=document.getElementById('menu');
+    b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);});
+    n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false');}});
+  })();
+</script>
+</body>
+</html>
